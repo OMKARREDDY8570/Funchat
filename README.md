@@ -192,3 +192,11 @@ Set `AI_API_KEY` to an Anthropic API key. The bot uses `claude-haiku-4-5-2025100
 ## License
 
 MIT
+
+---
+
+## ❤️ Support My Work
+
+If you find this project useful, consider supporting its development.
+
+[![Donate with Razorpay](https://img.shields.io/badge/Donate-Razorpay-blue?style=for-the-badge&logo=razorpay)](https://razorpay.me/@omkarreddy)
